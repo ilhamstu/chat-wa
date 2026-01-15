@@ -1,0 +1,150 @@
+.session-list {
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #ddd;
+  background: #fff;
+  height: 100%;
+}
+
+.session-header {
+  padding: 16px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.session-header h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.btn-new-chat {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #00a884;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.btn-new-chat:hover {
+  background: #008772;
+}
+
+.session-search {
+  padding: 8px 16px;
+}
+
+.session-search input {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1px solid #ddd;
+  border-radius: 24px;
+  font-size: 14px;
+  background: #f0f0f0;
+  outline: none;
+  transition: background 0.2s;
+}
+
+.session-search input:focus {
+  background: #fff;
+  border-color: #00a884;
+}
+
+.session-items {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.session-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 8px;
+  margin: 0 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.session-item:hover {
+  background: #f0f0f0;
+}
+
+.session-item.active {
+  background: #e5f6f5;
+}
+
+.session-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #00a884;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.session-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.session-name {
+  font-weight: 500;
+  font-size: 15px;
+  color: #000;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.session-last-message {
+  font-size: 13px;
+  color: #65676b;
+  margin-top: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.session-time {
+  font-size: 12px;
+  color: #65676b;
+  white-space: nowrap;
+  margin-left: 8px;
+}
+
+.no-sessions {
+  padding: 32px 16px;
+  text-align: center;
+  color: #65676b;
+}
+
+.loading {
+  padding: 32px 16px;
+  text-align: center;
+  color: #65676b;
+}
+
+@media (max-width: 768px) {
+  .session-list {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    max-height: 30vh;
+  }
+}
